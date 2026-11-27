@@ -1,4 +1,12 @@
 {
+  "Sponsors": {
+    "ko": "후원",
+    "ja": "スポンサー"
+  },
+  "SKKU Graduate School of AI": {
+    "ko": "성균관대학교 인공지능대학원",
+    "ja": "成均館大学校 人工知能大学院"
+  },
   "The workshop runs December 11–13, 2026. The main program is scheduled for December 12–13.": {
     "ko": "전체 행사 기간은 2026년 12월 11~13일이며, 본 프로그램은 12월 12~13일에 진행됩니다.",
     "ja": "全体の開催期間は2026年12月11〜13日で、本プログラムは12月12〜13日に行われます。"

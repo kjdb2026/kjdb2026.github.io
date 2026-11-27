@@ -1077,6 +1077,16 @@ td:last-child {
   font-size: 22px;
 }
 
+.sponsor-logo {
+  display: block;
+  width: min(380px, 100%);
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+  background: var(--surface);
+}
+
 .notice {
   display: grid;
   gap: 6px;
