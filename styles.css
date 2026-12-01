@@ -298,6 +298,22 @@ a {
   height: auto;
 }
 
+.cohost-banner {
+  grid-template-columns: minmax(0, 416px) minmax(0, 1fr);
+}
+
+.cohost-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 16px;
+  max-width: 416px;
+}
+
+.cohost-banner img {
+  width: 200px;
+}
+
 .cohost-banner strong {
   color: var(--teal-dark);
   font-size: 14px;
@@ -1321,6 +1337,10 @@ td:last-child {
 }
 
 @media (max-width: 860px) {
+  .cohost-banner {
+    grid-template-columns: 1fr;
+  }
+
   .hero {
     min-height: 88vh;
   }
@@ -1381,7 +1401,6 @@ td:last-child {
     padding: 14px 16px;
   }
 
-  .cohost-banner img,
   .sponsor-banner img {
     width: 200px;
   }

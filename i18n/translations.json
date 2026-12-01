@@ -1823,9 +1823,13 @@
     "ko": "서울대학교 로고",
     "ja": "ソウル大学校のロゴ"
   },
-  "This academic conference is jointly organized by the KJDB Organization Committee and Seoul National University.": {
-    "ko": "본 행사는 KJDB Organization Committee와 서울대학교에서 공동으로 개최하는 학술대회입니다.",
-    "ja": "本学術会議は、KJDB Organization Committeeとソウル大学校が共同で開催します。"
+  "Seoul National University IPAI logo": {
+    "ko": "서울대학교 IPAI 로고",
+    "ja": "ソウル大学校IPAIのロゴ"
+  },
+  "This academic conference is jointly organized by the KJDB Organization Committee, Seoul National University, and Seoul National University IPAI.": {
+    "ko": "본 행사는 KJDB Organization Committee와 서울대학교 및 서울대학교 IPAI가 공동으로 개최하는 학술대회입니다.",
+    "ja": "本学術会議は、KJDB Organization Committee、ソウル大学校、ソウル大学校IPAIが共同で開催します。"
   },
   "<0>Late-Bird Registration through December 1</0> <1>November 18–December 1, 2026: Regular Registration KRW 600,000 / JPY 68,400; Banquet Only KRW 120,000 / JPY 14,400 per person. Regular Registration includes the banquet. Online registration closes December 1 (KST/JST).</1>": {
     "ko": "<0>Late-Bird 등록은 12월 1일까지</0> <1>2026년 11월 18일~12월 1일: 일반 등록 600,000원 / 68,400엔, 연회만 참가 1인당 120,000원 / 14,400엔. 일반 등록비에는 연회가 포함됩니다. 온라인 등록 마감은 12월 1일(KST/JST)입니다.</1>",
