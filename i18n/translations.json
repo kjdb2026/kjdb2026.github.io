@@ -7,6 +7,10 @@
     "ko": "성균관대학교 인공지능대학원",
     "ja": "成均館大学校 人工知能大学院"
   },
+  "<0>Sponsorship</0>: This academic conference is sponsored by the Graduate School of Artificial Intelligence at Sungkyunkwan University.": {
+    "ko": "<0>후원</0>: 본 행사는 성균관대학교 인공지능대학원에서 후원하는 학술대회입니다.",
+    "ja": "<0>協賛</0>: 本学術会議は、成均館大学校人工知能大学院の協賛により開催されます。"
+  },
   "The workshop runs December 11–13, 2026. The main program is scheduled for December 12–13.": {
     "ko": "전체 행사 기간은 2026년 12월 11~13일이며, 본 프로그램은 12월 12~13일에 진행됩니다.",
     "ja": "全体の開催期間は2026年12月11〜13日で、本プログラムは12月12〜13日に行われます。"

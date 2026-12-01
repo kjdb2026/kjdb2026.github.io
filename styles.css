@@ -275,9 +275,10 @@ a {
   filter: drop-shadow(0 18px 34px rgba(8, 21, 20, 0.34));
 }
 
-.cohost-banner {
+.cohost-banner,
+.sponsor-banner {
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr);
+  grid-template-columns: 240px minmax(0, 1fr);
   align-items: center;
   gap: 20px;
   width: min(850px, 100%);
@@ -289,9 +290,10 @@ a {
   background: #fff;
 }
 
-.cohost-banner img {
+.cohost-banner img,
+.sponsor-banner img {
   display: block;
-  width: 190px;
+  width: 240px;
   max-width: 100%;
   height: auto;
 }
@@ -301,10 +303,23 @@ a {
   font-size: 14px;
 }
 
-.cohost-banner p {
+.cohost-banner p,
+.sponsor-banner p {
   margin: 6px 0 0;
   font-size: 16px;
   line-height: 1.5;
+}
+
+.sponsor-banner {
+  margin-top: 12px;
+}
+
+.sponsor-banner p {
+  margin: 0;
+}
+
+.sponsor-banner strong {
+  color: var(--teal-dark);
 }
 
 .hero-image {
@@ -1077,16 +1092,6 @@ td:last-child {
   font-size: 22px;
 }
 
-.sponsor-logo {
-  display: block;
-  width: min(380px, 100%);
-  height: auto;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 24px;
-  background: var(--surface);
-}
-
 .notice {
   display: grid;
   gap: 6px;
@@ -1369,14 +1374,16 @@ td:last-child {
 }
 
 @media (max-width: 640px) {
-  .cohost-banner {
+  .cohost-banner,
+  .sponsor-banner {
     grid-template-columns: 1fr;
     gap: 12px;
     padding: 14px 16px;
   }
 
-  .cohost-banner img {
-    width: 160px;
+  .cohost-banner img,
+  .sponsor-banner img {
+    width: 200px;
   }
 
   .cohost-banner p {
