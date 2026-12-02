@@ -299,19 +299,46 @@ a {
 }
 
 .cohost-banner {
-  grid-template-columns: minmax(0, 416px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 234px) minmax(0, 1fr);
+  gap: 24px;
 }
 
 .cohost-logos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: 16px;
-  max-width: 416px;
+  justify-items: center;
+  gap: 4px;
+  width: 100%;
+  max-width: 234px;
 }
 
 .cohost-banner img {
-  width: 200px;
+  width: 100%;
+}
+
+.cohost-logos img[src$="SNU.png"] {
+  /* Preserve the balanced visual sizes when the logos are stacked. */
+  width: calc(100% / 1.17);
+  /* Crop the source border and collapse 8px of top whitespace. */
+  margin-top: -8px;
+  clip-path: inset(8px 2px 2px 4px);
+}
+
+.cohost-logo-ipai {
+  display: flex;
+  align-items: center;
+  width: calc(100% - 8px);
+  overflow: hidden;
+  padding-left: 8px;
+  background: #fff;
+}
+
+.cohost-logo-ipai img {
+  /* Trim 8px of the image's right whitespace without scaling the logo. */
+  width: calc(100% + 8px);
+  max-width: none;
+  flex-shrink: 0;
 }
 
 .cohost-banner strong {
