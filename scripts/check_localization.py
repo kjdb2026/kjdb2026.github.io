@@ -34,6 +34,7 @@ def check():
     for path in files:
         document = documents[path.resolve()]
         lang = "en" if path.parent == ROOT else path.parent.name
+        assert not re.search(r"\?{3,}|\ufffd", content_text(document)), f"Corrupted text encoding: {path}"
         assert values(document, "html", "lang") == [lang], path
         assert len(nodes(document, attr="data-language-menu")) == 1, path
         language_links = nodes(document, "a", "data-language-link")
