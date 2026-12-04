@@ -1898,5 +1898,185 @@
   "JPY 14,400 <0>(20% increase)</0>": {
     "ko": "JPY 14,400 <0>(20% 인상)</0>",
     "ja": "JPY 14,400 <0>（20%増額）</0>"
+  },
+  "Registration is 08:00–09:00 on December 12. Lunch and the group meeting end at 17:00 on December 13 (KST); the excursion returns to the hotel at 16:30. Check the <0>program page</0> for updates before booking.": {
+    "ko": "현장 등록은 12월 12일 08:00–09:00에 진행됩니다. 점심 및 그룹 미팅은 12월 13일 17:00에 종료되며(KST), 견학 참가자는 16:30에 호텔로 복귀할 예정입니다. 예약 전 <0>프로그램 페이지</0>에서 변경 사항을 확인해 주세요.",
+    "ja": "受付は12月12日08:00–09:00です。昼食・グループミーティングは12月13日17:00に終了し（KST）、エクスカーションは16:30にホテルへ戻る予定です。予約前に<0>プログラムページ</0>で最新情報をご確認ください。"
+  },
+  "The program includes two keynotes, three research sessions, a panel, the banquet, and an excursion. Registration is 08:00–09:00 on December 12, followed by the opening. Lunch and the group meeting end at 17:00 on December 13 (KST); the excursion returns to the hotel at 16:30.": {
+    "ko": "프로그램에는 기조강연 2개, 연구 세션 3개, 패널 토론, 연회 및 견학이 포함됩니다. 현장 등록은 12월 12일 08:00–09:00이며, 이어서 개회가 진행됩니다. 점심 및 그룹 미팅은 12월 13일 17:00에 종료되며(KST), 견학 참가자는 16:30에 호텔로 복귀할 예정입니다.",
+    "ja": "プログラムには基調講演2件、研究セッション3件、パネル討論、懇親会、エクスカーションが含まれます。受付は12月12日08:00–09:00で、その後に開会します。昼食・グループミーティングは12月13日17:00に終了し（KST）、エクスカーションは16:30にホテルへ戻る予定です。"
+  },
+  "KJDB 2026 preliminary program for December 11–13, 2026: registration, a welcome reception, two keynotes, three research sessions, a panel, the banquet, group meetings, and an excursion. All times are KST (UTC+9).": {
+    "ko": "2026년 12월 11–13일 KJDB 2026 잠정 프로그램: 현장 등록, 환영 리셉션, 기조강연 2개, 연구 세션 3개, 패널 토론, 연회, 그룹 미팅 및 견학. 모든 시각은 한국 표준시(KST, UTC+9) 기준입니다.",
+    "ja": "2026年12月11〜13日のKJDB 2026暫定プログラム：受付、ウェルカムレセプション、基調講演2件、研究セッション3件、パネル討論、懇親会、グループミーティング、エクスカーション。時刻はすべて韓国標準時（KST、UTC+9）です。"
+  },
+  "December 11–13, 2026. A welcome reception, two keynotes, three research sessions, a panel discussion, and an excursion.": {
+    "ko": "2026년 12월 11–13일. 환영 리셉션, 기조강연 2개, 연구 세션 3개, 패널 토론 및 견학.",
+    "ja": "2026年12月11〜13日。ウェルカムレセプション、基調講演2件、研究セッション3件、パネル討論、エクスカーション。"
+  },
+  "Haewoori, Seoul City Hall · B1, 95 Seosomun-ro, Jung-gu, Seoul. A 3-minute walk from the hotel.": {
+    "ko": "해우리 서울시청점 · 서울 중구 서소문로 95, 지하 1층. 호텔에서 도보 3분 거리입니다.",
+    "ja": "ヘウリ ソウル市庁店（해우리 서울시청점）· ソウル市中区西小門路95、地下1階（서울 중구 서소문로 95）。ホテルから徒歩3分です。"
+  },
+  "<0>Registration</0>": {
+    "ko": "<0>현장 등록</0>",
+    "ja": "<0>受付</0>"
+  },
+  "Excursion: depart the hotel by bus at 12:30, have lunch at Mokmyeoksanbang (Namsan Tower), and visit the National Museum of Korea. Return to the hotel is scheduled for 16:30.": {
+    "ko": "견학: 12:30에 호텔에서 버스로 출발하여 목멱산방 남산타워점에서 점심 식사 후 국립중앙박물관을 방문합니다. 호텔 복귀 예정 시각은 16:30입니다.",
+    "ja": "エクスカーション：12:30にホテルをバスで出発し、モンミョクサンバン南山タワー店で昼食後、国立中央博物館を訪問します。ホテルへの帰着は16:30の予定です。"
+  },
+  "View the excursion itinerary and directions": {
+    "ko": "견학 일정 및 이동 안내 보기",
+    "ja": "エクスカーションの日程・アクセスを見る"
+  },
+  "KJDB 2026 social events: welcome reception at Haewoori, Seoul City Hall; the banquet; and the December 13 excursion to Mokmyeoksanbang and the National Museum of Korea.": {
+    "ko": "KJDB 2026 교류 행사: 해우리 서울시청점 환영 리셉션, 연회, 12월 13일 목멱산방 및 국립중앙박물관 견학 안내.",
+    "ja": "KJDB 2026交流イベント：ヘウリ ソウル市庁店でのウェルカムレセプション、懇親会、12月13日のモンミョクサンバンと国立中央博物館へのエクスカーション。"
+  },
+  "Reception, Banquet & Excursion | KJDB 2026": {
+    "ko": "리셉션·연회·견학 | KJDB 2026",
+    "ja": "レセプション・懇親会・エクスカーション | KJDB 2026"
+  },
+  "Reception, Banquet & Excursion": {
+    "ko": "리셉션·연회·견학",
+    "ja": "レセプション・懇親会・エクスカーション"
+  },
+  "<0>Haewoori, Seoul City Hall</0> (해우리 서울시청점)": {
+    "ko": "<0>해우리 서울시청점</0> (Haewoori, Seoul City Hall)",
+    "ja": "<0>ヘウリ ソウル市庁店</0>（해우리 서울시청점）"
+  },
+  "B1, 95 Seosomun-ro, Seosomun-dong, Jung-gu, Seoul. A 3-minute walk from Fraser Place Central Seoul.": {
+    "ko": "서울 중구 서소문로 95(서소문동), 지하 1층. 프레이저 플레이스 센트럴 서울에서 도보 3분 거리입니다.",
+    "ja": "ソウル市中区西小門路95（西小門洞）、地下1階（서울 중구 서소문로 95）。フレイザー プレイス セントラル ソウルから徒歩3分です。"
+  },
+  "Haewoori seafood set menu.": {
+    "ko": "해우리 바다 한상(해산물 정식).",
+    "ja": "ヘウリの海鮮定食。"
+  },
+  "<0>Walking directions from the hotel</0>": {
+    "ko": "<0>호텔에서 도보 길찾기</0>",
+    "ja": "<0>ホテルからの徒歩ルート</0>"
+  },
+  "Sunday afternoon": {
+    "ko": "일요일 오후",
+    "ja": "日曜日の午後"
+  },
+  "Excursion": {
+    "ko": "견학 (Excursion)",
+    "ja": "エクスカーション"
+  },
+  "<0>Sunday, December 13, 2026</0> · <1>12:30</1>–<2>16:30</2> (KST/JST)": {
+    "ko": "<0>2026년 12월 13일 일요일</0> · <1>12:30</1>–<2>16:30</2> (KST/JST)",
+    "ja": "<0>2026年12月13日（日）</0> · <1>12:30</1>–<2>16:30</2>（KST/JST）"
+  },
+  "Depart Fraser Place Central Seoul by bus for lunch at Mokmyeoksanbang (Namsan Tower), followed by a self-guided visit to the National Museum of Korea.": {
+    "ko": "프레이저 플레이스 센트럴 서울에서 버스로 출발하여 목멱산방 남산타워점에서 점심 식사 후 국립중앙박물관을 자유 관람합니다.",
+    "ja": "フレイザー プレイス セントラル ソウルをバスで出発し、モンミョクサンバン南山タワー店で昼食後、国立中央博物館を自由見学します。"
+  },
+  "Depart Fraser Place Central Seoul by bus.": {
+    "ko": "프레이저 플레이스 센트럴 서울에서 버스로 출발합니다.",
+    "ja": "フレイザー プレイス セントラル ソウルをバスで出発します。"
+  },
+  "Get off at the cable car station and walk to the restaurant.": {
+    "ko": "케이블카 정류장에서 하차한 후 식당까지 걸어서 이동합니다.",
+    "ja": "ケーブルカー乗り場でバスを降り、レストランまで歩きます。"
+  },
+  "Lunch at Mokmyeoksanbang, Namsan Tower branch.": {
+    "ko": "목멱산방 남산타워점에서 점심 식사를 합니다.",
+    "ja": "モンミョクサンバン南山タワー店で昼食をとります。"
+  },
+  "Walk back to the bus and ride to the museum.": {
+    "ko": "버스까지 걸어서 돌아온 후 박물관으로 이동합니다.",
+    "ja": "バスまで歩いて戻り、博物館へ移動します。"
+  },
+  "Self-guided visit to the National Museum of Korea.": {
+    "ko": "국립중앙박물관을 자유 관람합니다.",
+    "ja": "国立中央博物館を自由見学します。"
+  },
+  "Return to Fraser Place Central Seoul.": {
+    "ko": "프레이저 플레이스 센트럴 서울로 복귀합니다.",
+    "ja": "フレイザー プレイス セントラル ソウルへ戻ります。"
+  },
+  "Lunch and walking route": {
+    "ko": "점심 식사 및 도보 이동",
+    "ja": "昼食・徒歩ルート"
+  },
+  "<0>Mokmyeoksanbang, Namsan Tower branch</0> (목멱산방 남산타워점)": {
+    "ko": "<0>목멱산방 남산타워점</0> (Mokmyeoksanbang, Namsan Tower)",
+    "ja": "<0>モンミョクサンバン南山タワー店</0>（목멱산방 남산타워점）"
+  },
+  "Lunch is reserved for 30 participants. A sample dish is bulgogi bibimbap.": {
+    "ko": "점심 식사는 30명으로 예약되어 있습니다. 메뉴 예시: 불고기 비빔밥.",
+    "ja": "昼食は30名分を予約しています。料理の例：プルコギビビンバ。"
+  },
+  "The restaurant is a 7-minute walk from Sopa-gil public parking. The suggested 211 m walking route includes two flights of stairs.": {
+    "ko": "소파길 노상 공영주차장에서 식당까지 도보 약 7분입니다. 권장 도보 경로는 211m이며 계단 구간 2곳이 포함됩니다.",
+    "ja": "ソパギル路上公営駐車場（소파길 노상 공영주차장）からレストランまで徒歩約7分です。推奨徒歩ルートは211mで、階段が2か所あります。"
+  },
+  "<0>Restaurant location</0>": {
+    "ko": "<0>식당 위치 보기</0>",
+    "ja": "<0>レストランの場所</0>"
+  },
+  "<0>Walking directions from the parking lot</0>": {
+    "ko": "<0>주차장에서 도보 길찾기</0>",
+    "ja": "<0>駐車場からの徒歩ルート</0>"
+  },
+  "Bus routes and onward travel": {
+    "ko": "버스 이동 및 귀가 안내",
+    "ja": "バスのルート・帰路のご案内"
+  },
+  "<0>Hotel to the cable car station</0>: 2.8 km, about 20 minutes by bus.": {
+    "ko": "<0>호텔에서 케이블카 정류장까지</0>: 2.8km, 버스로 약 20분.",
+    "ja": "<0>ホテルからケーブルカー乗り場</0>：2.8km、バスで約20分。"
+  },
+  "<0>Cable car station to the museum</0>: 6.7 km, about 20 minutes by bus.": {
+    "ko": "<0>케이블카 정류장에서 박물관까지</0>: 6.7km, 버스로 약 20분.",
+    "ja": "<0>ケーブルカー乗り場から博物館</0>：6.7km、バスで約20分。"
+  },
+  "<0>Museum to the hotel</0>: 5.8 km, about 20 minutes by bus.": {
+    "ko": "<0>박물관에서 호텔까지</0>: 5.8km, 버스로 약 20분.",
+    "ja": "<0>博物館からホテル</0>：5.8km、バスで約20分。"
+  },
+  "After returning to the hotel, Seoul Station is approximately 1 km away (about a 15-minute walk).": {
+    "ko": "호텔 복귀 후 서울역까지는 약 1km로, 도보 약 15분이 소요됩니다.",
+    "ja": "ホテルに戻った後、ソウル駅までは約1km、徒歩約15分です。"
+  },
+  "View the Sunday program": {
+    "ko": "일요일 프로그램 보기",
+    "ja": "日曜日のプログラムを見る"
+  },
+  "Workshop excursion · December 13": {
+    "ko": "워크숍 견학 · 12월 13일",
+    "ja": "ワークショップ・エクスカーション · 12月13日"
+  },
+  "Join the afternoon excursion for lunch at Mokmyeoksanbang (Namsan Tower) and a self-guided visit to the National Museum of Korea. The bus departs Fraser Place Central Seoul at 12:30 and returns by 16:30 (KST/JST).": {
+    "ko": "오후 견학에서는 목멱산방 남산타워점에서 점심 식사 후 국립중앙박물관을 자유 관람합니다. 버스는 12:30에 프레이저 플레이스 센트럴 서울에서 출발하며, 16:30에 호텔로 복귀할 예정입니다(KST/JST).",
+    "ja": "午後のエクスカーションでは、モンミョクサンバン南山タワー店で昼食後、国立中央博物館を自由見学します。バスは12:30にフレイザー プレイス セントラル ソウルを出発し、16:30にホテルへ戻る予定です（KST/JST）。"
+  },
+  "<0>08:00</0> – <1>09:00</1>": {
+    "ko": "<0>08:00</0> – <1>09:00</1>",
+    "ja": "<0>08:00</0> – <1>09:00</1>"
+  },
+  "<0>12:30</0>": {
+    "ko": "<0>12:30</0>",
+    "ja": "<0>12:30</0>"
+  },
+  "<0>12:45</0> – <1>13:00</1>": {
+    "ko": "<0>12:45</0> – <1>13:00</1>",
+    "ja": "<0>12:45</0> – <1>13:00</1>"
+  },
+  "<0>14:00</0> – <1>14:30</1>": {
+    "ko": "<0>14:00</0> – <1>14:30</1>",
+    "ja": "<0>14:00</0> – <1>14:30</1>"
+  },
+  "<0>14:30</0> – <1>16:00</1>": {
+    "ko": "<0>14:30</0> – <1>16:00</1>",
+    "ja": "<0>14:30</0> – <1>16:00</1>"
+  },
+  "<0>16:00</0> – <1>16:30</1>": {
+    "ko": "<0>16:00</0> – <1>16:30</1>",
+    "ja": "<0>16:00</0> – <1>16:30</1>"
   }
 }
