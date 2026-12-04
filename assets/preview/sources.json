@@ -1,0 +1,178 @@
+{
+  "source_document": "KJDB2026_Preview.pdf",
+  "source_document_sha256": "9de6875ad93853f65e8d0865f20b0a56e8115a339f855b940a4b2471ffca4adc",
+  "source_document_date": "2026-11-30",
+  "extraction": "All 17 embedded JPEG images extracted at original resolution, without cropping or recompression.",
+  "images": [
+    {
+      "file": "hotel-entrance.jpg",
+      "pdf_page": 5,
+      "pdf_image_xref": 25,
+      "width": 976,
+      "height": 736,
+      "sha256": "228f8b9aa545b00c1dc6ad9208c01192f871540761fea0f290912dccba70f695",
+      "link": "assets/preview/hotel-entrance.jpg",
+      "description": "Hotel entrance"
+    },
+    {
+      "file": "seodaemun-room-seating.jpg",
+      "pdf_page": 8,
+      "pdf_image_xref": 33,
+      "width": 984,
+      "height": 737,
+      "sha256": "41dfa2b8c0cfa66a7fe85de8b3bb9f626b88f2d4e9821d909f401146319263ec",
+      "link": "assets/preview/seodaemun-room-seating.jpg",
+      "description": "Seodaemun Room · Seating"
+    },
+    {
+      "file": "seodaemun-room-screen.jpg",
+      "pdf_page": 8,
+      "pdf_image_xref": 34,
+      "width": 984,
+      "height": 732,
+      "sha256": "51fa9e5f9c325e4fe7f2f5addf7ef9117fbc7e7f51cbacdf2d99c476bc0b972b",
+      "link": "assets/preview/seodaemun-room-screen.jpg",
+      "description": "Seodaemun Room · Presentation area"
+    },
+    {
+      "file": "haewoori-seafood-menu.jpg",
+      "pdf_page": 9,
+      "pdf_image_xref": 45,
+      "width": 900,
+      "height": 328,
+      "sha256": "ede50a25ecce00db227821aa0cffef537c586d0999048174d015f2af1f5bb4ad",
+      "link": "https://pcmap.place.naver.com/restaurant/1767244103/menu/qJPcngFrb9RWmrNL6gkM",
+      "description": "Haewoori seafood set menu"
+    },
+    {
+      "file": "hotel-to-haewoori-map.jpg",
+      "pdf_page": 9,
+      "pdf_image_xref": 47,
+      "width": 826,
+      "height": 720,
+      "sha256": "1a438b9d237a06c816e496db207edcfc0e5395b205e622bcf969b19e428dc3cb",
+      "link": "https://map.naver.com/p/directions/3zhjGS,2ALT2n,%ED%94%84%EB%A0%88%EC%9D%B4%EC%A0%80%20%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%BC%ED%8A%B8%EB%9F%B4%20%EC%84%9C%EC%9A%B8,19507235,PLACE_POI/3zhpGO,2ALTx7,%ED%95%B4%EC%9A%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%B2%AD%EC%A0%90,1767244103,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
+      "description": "Hotel to Haewoori · 3-minute walk"
+    },
+    {
+      "file": "haewoori-entrance.jpg",
+      "pdf_page": 9,
+      "pdf_image_xref": 48,
+      "width": 893,
+      "height": 378,
+      "sha256": "7baefbd7af737b3df102cdf821da183c99197622af9a26e2f4a1dc5c9ee6e374",
+      "link": "assets/preview/haewoori-entrance.jpg",
+      "description": "Haewoori, Seoul City Hall · Entrance"
+    },
+    {
+      "file": "panorama-lounge.jpg",
+      "pdf_page": 10,
+      "pdf_image_xref": 51,
+      "width": 1107,
+      "height": 735,
+      "sha256": "aaabb77c754a5e247385550b90e234c51578bbb004427cceb25eacc1974c1980",
+      "link": "assets/preview/panorama-lounge.jpg",
+      "description": "Panorama Lounge & Bar · 23F"
+    },
+    {
+      "file": "first-floor-restaurant.jpg",
+      "pdf_page": 11,
+      "pdf_image_xref": 54,
+      "width": 994,
+      "height": 748,
+      "sha256": "c43eb956206f22f049c2c6c2cc7122b42a3dd2b45c445e741e54246506c2d40d",
+      "link": "assets/preview/first-floor-restaurant.jpg",
+      "description": "First Floor restaurant · 1F"
+    },
+    {
+      "file": "hotel-to-cable-car-map.jpg",
+      "pdf_page": 12,
+      "pdf_image_xref": 63,
+      "width": 780,
+      "height": 680,
+      "sha256": "d12601dda88172d7e4645d75d030e3ced40db249d22421527fa9dec3be043798",
+      "link": "https://map.naver.com/p/directions/3zhjGS,2ALT2n,%ED%94%84%EB%A0%88%EC%9D%B4%EC%A0%80%20%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%BC%ED%8A%B8%EB%9F%B4%20%EC%84%9C%EC%9A%B8,19507235,PLACE_POI/3zhUXx,2ALClF,%EC%86%8C%ED%8C%8C%EA%B8%B8%EB%85%B8%EC%83%81%20%EA%B3%B5%EC%98%81%EC%A3%BC%EC%B0%A8%EC%9E%A5,35823885,PLACE_POI/-/car?c=14.00,0,0,0,dh",
+      "description": "Hotel to the cable car station"
+    },
+    {
+      "file": "museum-introduction.jpg",
+      "pdf_page": 12,
+      "pdf_image_xref": 64,
+      "width": 829,
+      "height": 469,
+      "sha256": "0ce12e113d6b3cce25f4e79301a8ed22ff3e683553edfc7831669c96e6bc4e38",
+      "link": "https://www.youtube.com/watch?v=LBoUSwjklpU&t=2s",
+      "description": "Museum collection preview"
+    },
+    {
+      "file": "mokmyeoksanbang-entrance.jpg",
+      "pdf_page": 13,
+      "pdf_image_xref": 70,
+      "width": 898,
+      "height": 358,
+      "sha256": "8110371102a333287acfed6b6c2078ff45448e54902741be03085c99c843497d",
+      "link": "https://www.mokmyeoksanbang.com/namsan-tower/space/",
+      "description": "Mokmyeoksanbang · Namsan Tower branch"
+    },
+    {
+      "file": "parking-to-mokmyeoksanbang-map.jpg",
+      "pdf_page": 13,
+      "pdf_image_xref": 72,
+      "width": 826,
+      "height": 720,
+      "sha256": "34cc10253deee0d1b12712556301dfb3ca77f8cf3563afaf046385dadcc0462f",
+      "link": "https://map.naver.com/p/directions/3zhUXx,2ALClF,%EC%86%8C%ED%8C%8C%EA%B8%B8%EB%85%B8%EC%83%81%20%EA%B3%B5%EC%98%81%EC%A3%BC%EC%B0%A8%EC%9E%A5,35823885,PLACE_POI/3zhYd7,2ALA0m,%EB%AA%A9%EB%A9%B1%EC%82%B0%EB%B0%A9%20%EB%82%A8%EC%82%B0%ED%83%80%EC%9B%8C%EC%A0%90,1130184843,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
+      "description": "Parking lot to the restaurant · 7-minute walk"
+    },
+    {
+      "file": "bulgogi-bibimbap.jpg",
+      "pdf_page": 13,
+      "pdf_image_xref": 73,
+      "width": 899,
+      "height": 379,
+      "sha256": "3f0cd72e0cc45fde89423f1274310dd746c91cc9dbb2e5edca66b675baf2c6da",
+      "link": "assets/preview/bulgogi-bibimbap.jpg",
+      "description": "Sample dish · Bulgogi bibimbap"
+    },
+    {
+      "file": "cable-car-to-museum-map.jpg",
+      "pdf_page": 14,
+      "pdf_image_xref": 77,
+      "width": 826,
+      "height": 720,
+      "sha256": "41e8842c17d3f437613f80aeeca975804c38fd65429e9c6175ce3bfd38b88a6b",
+      "link": "https://map.naver.com/p/directions/3zhUXx,2ALClF,%EC%86%8C%ED%8C%8C%EA%B8%B8%EB%85%B8%EC%83%81%20%EA%B3%B5%EC%98%81%EC%A3%BC%EC%B0%A8%EC%9E%A5,35823885,PLACE_POI/3zhCLm,2AKgsV,%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80%20%EC%A3%BC%EC%B0%A8%EC%9E%A5,35824347,PLACE_POI/-/car?c=12.00,0,0,0,dh",
+      "description": "Cable car station to the museum"
+    },
+    {
+      "file": "national-museum.jpg",
+      "pdf_page": 14,
+      "pdf_image_xref": 78,
+      "width": 911,
+      "height": 801,
+      "sha256": "d6c54713c6914cdbca4a33cd02e445c2ff79f6328afcbc40e18f01d720c10521",
+      "link": "assets/preview/national-museum.jpg",
+      "description": "National Museum of Korea"
+    },
+    {
+      "file": "museum-to-hotel-map.jpg",
+      "pdf_page": 15,
+      "pdf_image_xref": 82,
+      "width": 826,
+      "height": 720,
+      "sha256": "dea030ba3d54bf3c52c1f1d0fc219da9bd4ced606f3ca5dbf706adcbf229cc25",
+      "link": "https://map.naver.com/p/directions/3zhCLm,2AKgsV,%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80%20%EC%A3%BC%EC%B0%A8%EC%9E%A5,35824347,PLACE_POI/3zhjGS,2ALT2n,%ED%94%84%EB%A0%88%EC%9D%B4%EC%A0%80%20%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%BC%ED%8A%B8%EB%9F%B4%20%EC%84%9C%EC%9A%B8,19507235,PLACE_POI/-/car?c=12.00,0,0,0,dh",
+      "description": "Museum to the hotel"
+    },
+    {
+      "file": "hotel-to-seoul-station-map.jpg",
+      "pdf_page": 15,
+      "pdf_image_xref": 83,
+      "width": 820,
+      "height": 772,
+      "sha256": "326e1cf40e3f60d7160c8b76aec9e74d1e602a3044657551755f8c0da31e537c",
+      "link": "assets/preview/hotel-to-seoul-station-map.jpg",
+      "description": "Hotel to Seoul Station"
+    }
+  ]
+}

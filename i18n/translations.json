@@ -2078,5 +2078,213 @@
   "<0>16:00</0> – <1>16:30</1>": {
     "ko": "<0>16:00</0> – <1>16:30</1>",
     "ja": "<0>16:00</0> – <1>16:30</1>"
+  },
+  "Photos and route maps supplied in the KJDB 2026 preview (November 30, 2026). Route maps: NAVER Map.": {
+    "ko": "사진과 경로 지도는 KJDB 2026 미리보기(2026년 11월 30일)에서 제공되었습니다. 경로 지도: 네이버 지도.",
+    "ja": "写真・ルート図はKJDB 2026プレビュー（2026年11月30日）より。ルート図：NAVER Map。"
+  },
+  "Hotel entrance": {
+    "ko": "호텔 입구",
+    "ja": "ホテルの入口"
+  },
+  "Street-level entrance to Fraser Place Central Seoul": {
+    "ko": "프레이저 플레이스 센트럴 서울의 도로변 입구",
+    "ja": "フレイザー プレイス セントラル ソウルの通りに面した入口"
+  },
+  "Seodaemun Room · Seating": {
+    "ko": "서대문룸 · 좌석 배치",
+    "ja": "西大門ルーム · 座席"
+  },
+  "Round tables and chairs inside Seodaemun Room on the second floor": {
+    "ko": "2층 서대문룸 내부의 원형 테이블과 의자",
+    "ja": "2階の西大門ルームに並ぶ丸テーブルと椅子"
+  },
+  "Seodaemun Room · Presentation area": {
+    "ko": "서대문룸 · 발표 공간",
+    "ja": "西大門ルーム · 発表スペース"
+  },
+  "Projection screen and lectern inside Seodaemun Room": {
+    "ko": "서대문룸의 프로젝션 스크린과 발표대",
+    "ja": "西大門ルームのスクリーンと演台"
+  },
+  "Workshop room": {
+    "ko": "워크숍 행사장",
+    "ja": "ワークショップ会場"
+  },
+  "Seodaemun Room (2F)": {
+    "ko": "서대문룸 (2층)",
+    "ja": "西大門ルーム（2階）"
+  },
+  "Workshop sessions take place in Seodaemun Room on the second floor of Fraser Place Central Seoul.": {
+    "ko": "워크숍 세션은 프레이저 플레이스 센트럴 서울 2층 서대문룸에서 진행됩니다.",
+    "ja": "ワークショップのセッションは、フレイザー プレイス セントラル ソウル2階の西大門ルーム（서대문룸）で行われます。"
+  },
+  "Haewoori, Seoul City Hall · Entrance": {
+    "ko": "해우리 서울시청점 · 입구",
+    "ja": "ヘウリ ソウル市庁店 · 入口"
+  },
+  "Restaurant entrance and Haewoori sign": {
+    "ko": "해우리 간판과 식당 입구",
+    "ja": "ヘウリの看板とレストランの入口"
+  },
+  "Haewoori seafood set menu": {
+    "ko": "해우리 바다 한상",
+    "ja": "ヘウリの海鮮定食"
+  },
+  "Haewoori seafood set with fish, rice and side dishes": {
+    "ko": "생선과 밥, 반찬으로 구성된 해우리 해산물 정식",
+    "ja": "魚、ご飯、小鉢が並ぶヘウリの海鮮定食"
+  },
+  "Hotel to Haewoori · 3-minute walk": {
+    "ko": "호텔에서 해우리까지 · 도보 3분",
+    "ja": "ホテルからヘウリまで · 徒歩3分"
+  },
+  "NAVER walking map from Fraser Place Central Seoul to Haewoori, Seoul City Hall": {
+    "ko": "프레이저 플레이스 센트럴 서울에서 해우리 서울시청점까지의 네이버 도보 경로 지도",
+    "ja": "ホテルからヘウリ ソウル市庁店へのNAVER徒歩ルート図"
+  },
+  "Saturday lunch and banquet": {
+    "ko": "토요일 점심 및 연회",
+    "ja": "土曜日の昼食・懇親会"
+  },
+  "Lunch buffet · Panorama Lounge & Bar": {
+    "ko": "점심 뷔페 · Panorama Lounge & Bar",
+    "ja": "昼食ビュッフェ · Panorama Lounge & Bar"
+  },
+  "December 12, 12:00–13:00 (KST/JST) · 23F, Fraser Place Central Seoul.": {
+    "ko": "12월 12일 12:00–13:00 (KST/JST) · 프레이저 플레이스 센트럴 서울 23층.",
+    "ja": "12月12日12:00–13:00（KST/JST）· フレイザー プレイス セントラル ソウル23階。"
+  },
+  "Panorama Lounge & Bar · 23F": {
+    "ko": "Panorama Lounge & Bar · 23층",
+    "ja": "Panorama Lounge & Bar · 23階"
+  },
+  "Window-side dining tables at Panorama Lounge and Bar": {
+    "ko": "Panorama Lounge & Bar의 창가 식사 공간",
+    "ja": "Panorama Lounge & Barの窓際のダイニングスペース"
+  },
+  "First Floor restaurant · 1F": {
+    "ko": "First Floor 레스토랑 · 1층",
+    "ja": "First Floorレストラン · 1階"
+  },
+  "Dining area of the First Floor restaurant": {
+    "ko": "First Floor 레스토랑의 실내 식사 공간",
+    "ja": "First Floorレストランのダイニングスペース"
+  },
+  "Social event sections": {
+    "ko": "교류 행사 안내 항목",
+    "ja": "交流イベントの案内項目"
+  },
+  "Mokmyeoksanbang · Namsan Tower branch": {
+    "ko": "목멱산방 · 남산타워점",
+    "ja": "モンミョクサンバン · 南山タワー店"
+  },
+  "Traditional-style entrance and stairs at Mokmyeoksanbang, Namsan Tower branch": {
+    "ko": "목멱산방 남산타워점의 한옥 입구와 계단",
+    "ja": "モンミョクサンバン南山タワー店の韓屋風の入口と階段"
+  },
+  "Sample dish · Bulgogi bibimbap": {
+    "ko": "메뉴 예시 · 불고기 비빔밥",
+    "ja": "料理の例 · プルコギビビンバ"
+  },
+  "Bulgogi bibimbap with rice, vegetables and side dishes": {
+    "ko": "밥과 채소, 반찬이 곁들여진 불고기 비빔밥",
+    "ja": "ご飯、野菜、小鉢を添えたプルコギビビンバ"
+  },
+  "Parking lot to the restaurant · 7-minute walk": {
+    "ko": "주차장에서 식당까지 · 도보 7분",
+    "ja": "駐車場からレストランまで · 徒歩7分"
+  },
+  "Walking map from Sopa-gil public parking to Mokmyeoksanbang": {
+    "ko": "소파길 노상 공영주차장에서 목멱산방까지의 도보 경로 지도",
+    "ja": "ソパギル路上公営駐車場からモンミョクサンバンへの徒歩ルート図"
+  },
+  "211 m; the suggested route includes two flights of stairs.": {
+    "ko": "211m이며, 권장 경로에 계단 구간 2곳이 포함됩니다.",
+    "ja": "211m。推奨ルートには階段が2か所あります。"
+  },
+  "National Museum of Korea": {
+    "ko": "국립중앙박물관",
+    "ja": "国立中央博物館"
+  },
+  "National Museum of Korea building and reflecting pond": {
+    "ko": "국립중앙박물관 건물과 연못",
+    "ja": "国立中央博物館の建物と池"
+  },
+  "Museum collection preview": {
+    "ko": "박물관 소장품 미리보기",
+    "ja": "博物館の所蔵品プレビュー"
+  },
+  "An exhibit shown in the National Museum of Korea introduction video": {
+    "ko": "국립중앙박물관 소개 영상에 등장하는 전시품",
+    "ja": "国立中央博物館の紹介動画に登場する展示品"
+  },
+  "Explore the museum before the self-guided visit.": {
+    "ko": "자유 관람에 앞서 박물관 소개 영상을 확인해 보세요.",
+    "ja": "自由見学の前に博物館の紹介動画をご覧ください。"
+  },
+  "Watch the museum introduction": {
+    "ko": "박물관 소개 영상 보기",
+    "ja": "博物館の紹介動画を見る"
+  },
+  "Hotel to the cable car station": {
+    "ko": "호텔에서 케이블카 정류장까지",
+    "ja": "ホテルからケーブルカー乗り場へ"
+  },
+  "Bus route map from the hotel to the Namsan cable car station": {
+    "ko": "호텔에서 남산 케이블카 정류장까지의 버스 이동 지도",
+    "ja": "ホテルから南山ケーブルカー乗り場へのバスルート図"
+  },
+  "2.8 km, about 20 minutes by bus. Departure: 12:30.": {
+    "ko": "2.8km, 버스로 약 20분. 출발 시각: 12:30.",
+    "ja": "2.8km、バスで約20分。出発時刻：12:30。"
+  },
+  "Cable car station to the museum": {
+    "ko": "케이블카 정류장에서 박물관까지",
+    "ja": "ケーブルカー乗り場から博物館へ"
+  },
+  "Bus route map from the cable car station to the National Museum of Korea": {
+    "ko": "케이블카 정류장에서 국립중앙박물관까지의 버스 이동 지도",
+    "ja": "ケーブルカー乗り場から国立中央博物館へのバスルート図"
+  },
+  "6.7 km, about 20 minutes by bus.": {
+    "ko": "6.7km, 버스로 약 20분.",
+    "ja": "6.7km、バスで約20分。"
+  },
+  "Museum to the hotel": {
+    "ko": "박물관에서 호텔까지",
+    "ja": "博物館からホテルへ"
+  },
+  "Return bus route map from the National Museum of Korea to the hotel": {
+    "ko": "국립중앙박물관에서 호텔로 돌아오는 버스 이동 지도",
+    "ja": "国立中央博物館からホテルへの帰りのバスルート図"
+  },
+  "5.8 km, about 20 minutes by bus. Return trip: 16:00–16:30.": {
+    "ko": "5.8km, 버스로 약 20분. 복귀 일정: 16:00–16:30.",
+    "ja": "5.8km、バスで約20分。帰路の予定：16:00–16:30。"
+  },
+  "Hotel to Seoul Station": {
+    "ko": "호텔에서 서울역까지",
+    "ja": "ホテルからソウル駅へ"
+  },
+  "Walking map from Fraser Place Central Seoul to Seoul Station": {
+    "ko": "프레이저 플레이스 센트럴 서울에서 서울역까지의 도보 경로 지도",
+    "ja": "フレイザー プレイス セントラル ソウルからソウル駅への徒歩ルート図"
+  },
+  "After returning to the hotel: 1 km, about a 15-minute walk.": {
+    "ko": "호텔 복귀 후 이동: 1km, 도보 약 15분.",
+    "ja": "ホテル帰着後の移動：1km、徒歩約15分。"
+  },
+  "December 13, 14:30–16:00 (KST/JST) · Self-guided museum visit.": {
+    "ko": "12월 13일 14:30–16:00 (KST/JST) · 박물관 자유 관람.",
+    "ja": "12月13日14:30–16:00（KST/JST）· 博物館を自由見学。"
+  },
+  "View dining venues and photos": {
+    "ko": "식사 장소 및 사진 보기",
+    "ja": "食事会場・写真を見る"
+  },
+  "Select photos for a larger view or related information. Route maps link to directions where available.": {
+    "ko": "??? ???? ?? ??? ?? ?? ??? ??? ? ????. ?? ??? ??? ??? ?? ?? ?? ??? ?????.",
+    "ja": "??????????????????????????????????????????????????"
   }
 }
