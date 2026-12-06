@@ -2,7 +2,7 @@
   "source_document": "KJDB2026_Preview.pdf",
   "source_document_sha256": "9de6875ad93853f65e8d0865f20b0a56e8115a339f855b940a4b2471ffca4adc",
   "source_document_date": "2026-11-30",
-  "extraction": "All 17 embedded JPEG images extracted at original resolution, without cropping or recompression.",
+  "extraction": "Embedded images extracted at original resolution without cropping. Reception images replaced from page 10 of the revised preview, with source overrides recorded per image; the masked samgyeopsal image is saved as PNG to preserve transparency. Other JPEG images retain their original bytes.",
   "images": [
     {
       "file": "hotel-entrance.jpg",
@@ -35,34 +35,53 @@
       "description": "Seodaemun Room · Presentation area"
     },
     {
-      "file": "haewoori-seafood-menu.jpg",
-      "pdf_page": 9,
-      "pdf_image_xref": 45,
-      "width": 900,
-      "height": 328,
-      "sha256": "ede50a25ecce00db227821aa0cffef537c586d0999048174d015f2af1f5bb4ad",
-      "link": "https://pcmap.place.naver.com/restaurant/1767244103/menu/qJPcngFrb9RWmrNL6gkM",
-      "description": "Haewoori seafood set menu"
+      "file": "jeongsukseong-entrance.jpg",
+      "source_document": "KJDB2026_Preview (1).pdf",
+      "source_document_sha256": "420f957a13c6cc5f5937ec435a4185b5d6af36b1ff274017044359f7c9d7c62c",
+      "pdf_page": 10,
+      "pdf_image_xref": 67,
+      "width": 707,
+      "height": 372,
+      "sha256": "9a6d45549fef7ace9fd6dc42b73443618a66cf2a512f7f32dc92e56e0201e7bd",
+      "link": "assets/preview/jeongsukseong-entrance.jpg",
+      "description": "Jeongsukseong, Seodaemun · Entrance"
     },
     {
-      "file": "hotel-to-haewoori-map.jpg",
-      "pdf_page": 9,
-      "pdf_image_xref": 47,
-      "width": 826,
-      "height": 720,
-      "sha256": "1a438b9d237a06c816e496db207edcfc0e5395b205e622bcf969b19e428dc3cb",
-      "link": "https://map.naver.com/p/directions/3zhjGS,2ALT2n,%ED%94%84%EB%A0%88%EC%9D%B4%EC%A0%80%20%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%BC%ED%8A%B8%EB%9F%B4%20%EC%84%9C%EC%9A%B8,19507235,PLACE_POI/3zhpGO,2ALTx7,%ED%95%B4%EC%9A%B0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%B2%AD%EC%A0%90,1767244103,PLACE_POI/-/walk?c=17.00,0,0,0,dh",
-      "description": "Hotel to Haewoori · 3-minute walk"
+      "file": "jeongsukseong-samgyeopsal.png",
+      "source_document": "KJDB2026_Preview (1).pdf",
+      "source_document_sha256": "420f957a13c6cc5f5937ec435a4185b5d6af36b1ff274017044359f7c9d7c62c",
+      "pdf_page": 10,
+      "pdf_image_xref": 63,
+      "width": 383,
+      "height": 288,
+      "sha256": "f57b535305b7d5a0cdd86e12ae6665545bf73b8965151f9bb19d3e623a9424ea",
+      "link": "assets/preview/jeongsukseong-samgyeopsal.png",
+      "description": "Korean samgyeopsal · Thick-cut pork belly",
+      "pdf_image_smask_xref": 64
     },
     {
-      "file": "haewoori-entrance.jpg",
-      "pdf_page": 9,
-      "pdf_image_xref": 48,
-      "width": 893,
-      "height": 378,
-      "sha256": "7baefbd7af737b3df102cdf821da183c99197622af9a26e2f4a1dc5c9ee6e374",
-      "link": "assets/preview/haewoori-entrance.jpg",
-      "description": "Haewoori, Seoul City Hall · Entrance"
+      "file": "jeongsukseong-grill.jpg",
+      "source_document": "KJDB2026_Preview (1).pdf",
+      "source_document_sha256": "420f957a13c6cc5f5937ec435a4185b5d6af36b1ff274017044359f7c9d7c62c",
+      "pdf_page": 10,
+      "pdf_image_xref": 65,
+      "width": 340,
+      "height": 255,
+      "sha256": "ac4c6ddd6dccabf996b3f5d0abaf6124bcf102078067f197501fbfbda9fa76cc",
+      "link": "assets/preview/jeongsukseong-grill.jpg",
+      "description": "Korean samgyeopsal · Grilled pork belly"
+    },
+    {
+      "file": "hotel-to-jeongsukseong-map.jpg",
+      "source_document": "KJDB2026_Preview (1).pdf",
+      "source_document_sha256": "420f957a13c6cc5f5937ec435a4185b5d6af36b1ff274017044359f7c9d7c62c",
+      "pdf_page": 10,
+      "pdf_image_xref": 66,
+      "width": 789,
+      "height": 728,
+      "sha256": "3503a1f7ca7736e863e0f50563673a52d800a34f7bf2f4060e552fad7e5e8b8d",
+      "link": "https://naver.me/F421nx2l",
+      "description": "Hotel to Jeongsukseong · 13-minute walk"
     },
     {
       "file": "panorama-lounge.jpg",

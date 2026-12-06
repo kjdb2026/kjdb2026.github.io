@@ -1915,9 +1915,9 @@
     "ko": "2026년 12월 11–13일. 환영 리셉션, 기조강연 2개, 연구 세션 3개, 패널 토론 및 견학.",
     "ja": "2026年12月11〜13日。ウェルカムレセプション、基調講演2件、研究セッション3件、パネル討論、エクスカーション。"
   },
-  "Haewoori, Seoul City Hall · B1, 95 Seosomun-ro, Jung-gu, Seoul. A 3-minute walk from the hotel.": {
-    "ko": "해우리 서울시청점 · 서울 중구 서소문로 95, 지하 1층. 호텔에서 도보 3분 거리입니다.",
-    "ja": "ヘウリ ソウル市庁店（해우리 서울시청점）· ソウル市中区西小門路95、地下1階（서울 중구 서소문로 95）。ホテルから徒歩3分です。"
+  "Jeongsukseong, Seodaemun · 1F, 84 Kyonggidae-ro, Seodaemun-gu, Seoul. A 13-minute walk from the hotel.": {
+    "ko": "정숙성 서대문점 · 서울 서대문구 경기대로 84, 1층. 호텔에서 도보 13분 거리입니다.",
+    "ja": "チョンスクソン 西大門店（정숙성 서대문점）· ソウル市西大門区京畿大路84、1階（서울 서대문구 경기대로 84）。ホテルから徒歩13分です。"
   },
   "<0>Registration</0>": {
     "ko": "<0>현장 등록</0>",
@@ -1931,9 +1931,9 @@
     "ko": "견학 일정 및 이동 안내 보기",
     "ja": "エクスカーションの日程・アクセスを見る"
   },
-  "KJDB 2026 social events: welcome reception at Haewoori, Seoul City Hall; the banquet; and the December 13 excursion to Mokmyeoksanbang and the National Museum of Korea.": {
-    "ko": "KJDB 2026 교류 행사: 해우리 서울시청점 환영 리셉션, 연회, 12월 13일 목멱산방 및 국립중앙박물관 견학 안내.",
-    "ja": "KJDB 2026交流イベント：ヘウリ ソウル市庁店でのウェルカムレセプション、懇親会、12月13日のモンミョクサンバンと国立中央博物館へのエクスカーション。"
+  "KJDB 2026 social events: welcome reception at Jeongsukseong, Seodaemun, with Korean samgyeopsal; the banquet; and the December 13 excursion to Mokmyeoksanbang and the National Museum of Korea.": {
+    "ko": "KJDB 2026 교류 행사: 정숙성 서대문점에서 삼겹살과 함께하는 환영 리셉션, 연회, 12월 13일 목멱산방 및 국립중앙박물관 견학 안내.",
+    "ja": "KJDB 2026交流イベント：チョンスクソン 西大門店でサムギョプサルを楽しむウェルカムレセプション、懇親会、12月13日のモンミョクサンバンと国立中央博物館へのエクスカーション。"
   },
   "Reception, Banquet & Excursion | KJDB 2026": {
     "ko": "리셉션·연회·견학 | KJDB 2026",
@@ -1943,17 +1943,17 @@
     "ko": "리셉션·연회·견학",
     "ja": "レセプション・懇親会・エクスカーション"
   },
-  "<0>Haewoori, Seoul City Hall</0> (해우리 서울시청점)": {
-    "ko": "<0>해우리 서울시청점</0> (Haewoori, Seoul City Hall)",
-    "ja": "<0>ヘウリ ソウル市庁店</0>（해우리 서울시청점）"
+  "<0>Jeongsukseong, Seodaemun</0> (정숙성 서대문점)": {
+    "ko": "<0>정숙성 서대문점</0> (Jeongsukseong, Seodaemun)",
+    "ja": "<0>チョンスクソン 西大門店</0>（정숙성 서대문점）"
   },
-  "B1, 95 Seosomun-ro, Seosomun-dong, Jung-gu, Seoul. A 3-minute walk from Fraser Place Central Seoul.": {
-    "ko": "서울 중구 서소문로 95(서소문동), 지하 1층. 프레이저 플레이스 센트럴 서울에서 도보 3분 거리입니다.",
-    "ja": "ソウル市中区西小門路95（西小門洞）、地下1階（서울 중구 서소문로 95）。フレイザー プレイス セントラル ソウルから徒歩3分です。"
+  "1F, 84 Kyonggidae-ro, Seodaemun-gu, Seoul. A 13-minute walk from Fraser Place Central Seoul.": {
+    "ko": "서울 서대문구 경기대로 84, 1층. 프레이저 플레이스 센트럴 서울에서 도보 13분 거리입니다.",
+    "ja": "ソウル市西大門区京畿大路84、1階（서울 서대문구 경기대로 84）。フレイザー プレイス セントラル ソウルから徒歩13分です。"
   },
-  "Haewoori seafood set menu.": {
-    "ko": "해우리 바다 한상(해산물 정식).",
-    "ja": "ヘウリの海鮮定食。"
+  "Menu: Korean samgyeopsal (grilled pork belly). Reservation confirmed.": {
+    "ko": "메뉴: 삼겹살. 예약이 완료되었습니다.",
+    "ja": "メニュー：サムギョプサル（豚バラ肉の焼肉）。予約済みです。"
   },
   "<0>Walking directions from the hotel</0>": {
     "ko": "<0>호텔에서 도보 길찾기</0>",
@@ -2079,9 +2079,9 @@
     "ko": "<0>16:00</0> – <1>16:30</1>",
     "ja": "<0>16:00</0> – <1>16:30</1>"
   },
-  "Photos and route maps supplied in the KJDB 2026 preview (November 30, 2026). Route maps: NAVER Map.": {
-    "ko": "사진과 경로 지도는 KJDB 2026 미리보기(2026년 11월 30일)에서 제공되었습니다. 경로 지도: 네이버 지도.",
-    "ja": "写真・ルート図はKJDB 2026プレビュー（2026年11月30日）より。ルート図：NAVER Map。"
+  "Photos and route maps supplied in the KJDB 2026 previews. Route maps: NAVER Map.": {
+    "ko": "사진과 경로 지도는 KJDB 2026 사전 안내 자료에서 제공되었습니다. 경로 지도: 네이버 지도.",
+    "ja": "写真とルート図はKJDB 2026事前案内資料より。ルート図：NAVERマップ。"
   },
   "Hotel entrance": {
     "ko": "호텔 입구",
@@ -2119,29 +2119,29 @@
     "ko": "워크숍 세션은 프레이저 플레이스 센트럴 서울 2층 서대문룸에서 진행됩니다.",
     "ja": "ワークショップのセッションは、フレイザー プレイス セントラル ソウル2階の西大門ルーム（서대문룸）で行われます。"
   },
-  "Haewoori, Seoul City Hall · Entrance": {
-    "ko": "해우리 서울시청점 · 입구",
-    "ja": "ヘウリ ソウル市庁店 · 入口"
+  "Jeongsukseong, Seodaemun · Entrance": {
+    "ko": "정숙성 서대문점 · 입구",
+    "ja": "チョンスクソン 西大門店 · 入口"
   },
-  "Restaurant entrance and Haewoori sign": {
-    "ko": "해우리 간판과 식당 입구",
-    "ja": "ヘウリの看板とレストランの入口"
+  "Restaurant entrance and Jeongsukseong sign": {
+    "ko": "정숙성 간판과 식당 입구",
+    "ja": "チョンスクソンの看板とレストランの入口"
   },
-  "Haewoori seafood set menu": {
-    "ko": "해우리 바다 한상",
-    "ja": "ヘウリの海鮮定食"
+  "Korean samgyeopsal (grilled pork belly)": {
+    "ko": "삼겹살",
+    "ja": "サムギョプサル（豚バラ肉の焼肉）"
   },
-  "Haewoori seafood set with fish, rice and side dishes": {
-    "ko": "생선과 밥, 반찬으로 구성된 해우리 해산물 정식",
-    "ja": "魚、ご飯、小鉢が並ぶヘウリの海鮮定食"
+  "Thick-cut pork belly at Jeongsukseong": {
+    "ko": "정숙성의 두툼한 삼겹살",
+    "ja": "チョンスクソンの厚切り豚バラ肉"
   },
-  "Hotel to Haewoori · 3-minute walk": {
-    "ko": "호텔에서 해우리까지 · 도보 3분",
-    "ja": "ホテルからヘウリまで · 徒歩3分"
+  "Hotel to Jeongsukseong · 13-minute walk": {
+    "ko": "호텔에서 정숙성까지 · 도보 13분",
+    "ja": "ホテルからチョンスクソンまで · 徒歩13分"
   },
-  "NAVER walking map from Fraser Place Central Seoul to Haewoori, Seoul City Hall": {
-    "ko": "프레이저 플레이스 센트럴 서울에서 해우리 서울시청점까지의 네이버 도보 경로 지도",
-    "ja": "ホテルからヘウリ ソウル市庁店へのNAVER徒歩ルート図"
+  "NAVER walking map from Fraser Place Central Seoul to Jeongsukseong, Seodaemun": {
+    "ko": "프레이저 플레이스 센트럴 서울에서 정숙성 서대문점까지의 네이버 도보 경로 지도",
+    "ja": "ホテルからチョンスクソン 西大門店へのNAVER徒歩ルート図"
   },
   "Saturday lunch and banquet": {
     "ko": "토요일 점심 및 연회",
@@ -2286,5 +2286,13 @@
   "Select photos for a larger view or related information. Route maps link to directions where available.": {
     "ko": "사진을 선택하면 확대 이미지 또는 관련 정보를 확인할 수 있습니다. 경로 지도는 길찾기 링크가 있는 경우 해당 안내로 연결됩니다.",
     "ja": "写真を選択すると拡大画像や関連情報を確認できます。ルート図は、リンクがある場合は経路案内を開きます。"
+  },
+  "Samgyeopsal grilling with vegetables at Jeongsukseong": {
+    "ko": "정숙성에서 채소와 함께 굽는 삼겹살",
+    "ja": "チョンスクソンで野菜と一緒に焼くサムギョプサル"
+  },
+  "Photos and route maps supplied in the KJDB 2026 preview (November 30, 2026). Route maps: NAVER Map.": {
+    "ko": "사진과 경로 지도는 KJDB 2026 미리보기(2026년 11월 30일)에서 제공되었습니다. 경로 지도: 네이버 지도.",
+    "ja": "写真・ルート図はKJDB 2026プレビュー（2026年11月30日）より。ルート図：NAVER Map。"
   }
 }
