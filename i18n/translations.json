@@ -1367,9 +1367,9 @@
     "ko": "프로그램에는 기조강연 2개, 연구 세션 3개, 패널 토론 및 연회가 포함됩니다. 개회는 12월 12일 09:00이며, 점심 및 그룹 미팅은 12월 13일 17:00에 종료됩니다(KST).",
     "ja": "プログラムには、基調講演2件、研究セッション3件、パネル討論、懇親会が含まれます。開会は12月12日09:00、昼食・グループミーティングの終了は12月13日17:00です（KST）。"
   },
-  "Program update: on December 12, lunch (12:00–13:00) will be a lunch buffet at Panorama Lounge & Bar, 23F, and the banquet (19:00–21:00) will be a dinner buffet at First Floor, 1F.": {
-    "ko": "프로그램 업데이트: 12월 12일 점심(12:00–13:00)은 Panorama Lounge & Bar, 23층에서 런치 뷔페로, 연회(19:00–21:00)는 First Floor, 1층에서 디너 뷔페로 제공됩니다.",
-    "ja": "プログラム更新：12月12日の昼食（12:00–13:00）はPanorama Lounge & Bar、23階でのランチビュッフェ、懇親会（19:00–21:00）はFirst Floor、1階でのディナービュッフェとなります。"
+  "Program update: on December 12, lunch (12:00–13:00) will be a lunch buffet at Panorama Lounge & Bar, 23F, and the banquet (18:00–21:00) will be a dinner buffet at First Floor, 1F.": {
+    "ko": "프로그램 업데이트: 12월 12일 점심(12:00–13:00)은 Panorama Lounge & Bar, 23층에서 런치 뷔페로, 연회(18:00–21:00)는 First Floor, 1층에서 디너 뷔페로 제공됩니다.",
+    "ja": "プログラム更新：12月12日の昼食（12:00–13:00）はPanorama Lounge & Bar、23階でのランチビュッフェ、懇親会（18:00–21:00）はFirst Floor、1階でのディナービュッフェとなります。"
   },
   "KJDB 2026 keynotes: Jae-Gil Lee (KAIST), December 12 at 09:10, and Masatoshi Yoshikawa (Osaka Seikei University), December 13 at 09:00. Preliminary schedule, KST.": {
     "ko": "KJDB 2026 기조강연: Jae-Gil Lee(KAIST), 12월 12일 09:10 / Masatoshi Yoshikawa(오사카세이케이대학교), 12월 13일 09:00. 잠정 일정이며 시각은 KST 기준입니다.",
@@ -1615,9 +1615,9 @@
     "ko": "점심 및 그룹 미팅",
     "ja": "昼食・グループミーティング"
   },
-  "<0>Saturday, December 12, 2026</0> · <1>19:00</1>–<2>21:00</2> (KST). Dinner Buffet at First Floor, 1F.": {
-    "ko": "<0>2026년 12월 12일 토요일</0> · <1>19:00</1>–<2>21:00</2> (KST). First Floor, 1층에서 디너 뷔페가 제공됩니다.",
-    "ja": "<0>2026年12月12日（土）</0> · <1>19:00</1>–<2>21:00</2>（KST）。First Floor、1階でのディナービュッフェです。"
+  "<0>Saturday, December 12, 2026</0> · <1>18:00</1>–<2>21:00</2> (KST). Dinner Buffet at First Floor, 1F.": {
+    "ko": "<0>2026년 12월 12일 토요일</0> · <1>18:00</1>–<2>21:00</2> (KST). First Floor, 1층에서 디너 뷔페가 제공됩니다.",
+    "ja": "<0>2026年12月12日（土）</0> · <1>18:00</1>–<2>21:00</2>（KST）。First Floor、1階でのディナービュッフェです。"
   },
   "View the banquet in the program": {
     "ko": "프로그램에서 연회 일정 보기",
@@ -1666,6 +1666,10 @@
   "<0>19:00</0> – <1>21:00</1>": {
     "ko": "<0>19:00</0> – <1>21:00</1>",
     "ja": "<0>19:00</0> – <1>21:00</1>"
+  },
+  "<0>18:00</0> – <1>21:00</1>": {
+    "ko": "<0>18:00</0> – <1>21:00</1>",
+    "ja": "<0>18:00</0> – <1>21:00</1>"
   },
   "<0>09:00</0> – <1>10:00</1>": {
     "ko": "<0>09:00</0> – <1>10:00</1>",
