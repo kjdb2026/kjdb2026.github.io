@@ -1,4 +1,52 @@
 {
+  "<0>Registration Fees</0> <1>View Program</1> <2>Workshop photos</2>": {
+    "ko": "<0>등록비 안내</0> <1>프로그램 보기</1> <2>행사 사진 보기</2>",
+    "ja": "<0>参加費のご案内</0> <1>プログラムを見る</1> <2>開催写真を見る</2>"
+  },
+  "Photo gallery": {
+    "ko": "행사 사진",
+    "ja": "フォトギャラリー"
+  },
+  "Moments from KJDB 2026": {
+    "ko": "사진으로 만나는 KJDB 2026",
+    "ja": "写真で振り返るKJDB 2026"
+  },
+  "Participants together at the workshop and around Seoul. Select a photo to view the original.": {
+    "ko": "워크숍과 서울 곳곳에서 함께한 순간을 담았습니다. 사진을 선택하면 원본을 볼 수 있습니다.",
+    "ja": "ワークショップやソウル各地でのひとときを収めました。写真を選ぶと元の画像をご覧いただけます。"
+  },
+  "KJDB 2026 participants raising their fists for a group photo in the workshop room": {
+    "ko": "워크숍 행사장에서 주먹을 들어 단체사진을 촬영하는 KJDB 2026 참가자들",
+    "ja": "ワークショップ会場で拳を上げて集合写真を撮るKJDB 2026の参加者たち"
+  },
+  "KJDB 2026 participants posing together beneath the workshop banner": {
+    "ko": "워크숍 현수막 아래에서 함께 단체사진을 촬영하는 KJDB 2026 참가자들",
+    "ja": "ワークショップの横断幕の下で集合写真を撮るKJDB 2026の参加者たち"
+  },
+  "Workshop participants holding the KJDB 2026 banner in front of a traditional Korean building": {
+    "ko": "한옥 앞에서 KJDB 2026 현수막을 들고 함께 선 워크숍 참가자들",
+    "ja": "韓国の伝統家屋の前でKJDB 2026の横断幕を持って並ぶ参加者たち"
+  },
+  "Workshop participants holding the KJDB 2026 banner outside a museum in Seoul": {
+    "ko": "서울의 박물관 앞에서 KJDB 2026 현수막을 들고 함께 선 워크숍 참가자들",
+    "ja": "ソウルの博物館の前でKJDB 2026の横断幕を持って並ぶ参加者たち"
+  },
+  "Together at the workshop": {
+    "ko": "워크숍에서 함께한 순간",
+    "ja": "ワークショップでのひととき"
+  },
+  "KJDB 2026 group photo": {
+    "ko": "KJDB 2026 단체사진",
+    "ja": "KJDB 2026 集合写真"
+  },
+  "Shared moments outdoors": {
+    "ko": "야외에서 나눈 추억",
+    "ja": "屋外での思い出"
+  },
+  "Exploring Seoul together": {
+    "ko": "함께 둘러본 서울",
+    "ja": "みんなで巡るソウル"
+  },
   "Sponsors": {
     "ko": "후원",
     "ja": "スポンサー"
